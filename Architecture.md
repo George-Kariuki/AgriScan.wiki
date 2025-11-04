@@ -181,16 +181,26 @@ cd app
 flutter pub get
 flutter run
 
+```
+
 ## 🚀 Deployment Strategy
 
-| Environment    | Purpose      | Tech                        |
-| -------------- | ------------ | --------------------------- |
-| Local          | Dev testing  | Uvicorn + Hot Reload        |
-| Cloud (Future) | Production   | Render / Railway / Supabase |
-| Edge (Planned) | Farm devices | TensorFlow Lite on mobile   |
+AgriScan is designed for flexible deployment across different environments — from local testing to edge inference on mobile.
+
+| **Environment** | **Purpose** | **Tech Stack / Tools** |
+|------------------|-------------|-------------------------|
+| 🧑‍💻 Local | Development & testing | **FastAPI + Uvicorn** (hot reload) |
+| ☁️ Cloud (Future) | Production deployment | **Render**, **Railway**, **Supabase** |
+| 📱 Edge (Planned) | On-device farm use | **TensorFlow Lite** (mobile inference) |
+
+Each deployment option is containerized via **Docker**, ensuring consistent behavior across environments.  
+Future plans include lightweight edge deployments for **farm kits** (solar-powered mobile devices).
+
+---
 
 ## 📦 Repository Structure
 
+```plaintext
 AgriScan/
 ├── api/
 │   ├── app/
@@ -224,19 +234,35 @@ AgriScan/
 ├── LICENSE
 └── README.md
 
+```
+
+## 📁 Structure Notes
+
+- **`/api/`** → FastAPI backend and ML inference logic  
+- **`/app/`** → Flutter mobile app (offline-first)  
+- **`/models/`** → Trained models, conversion scripts, and labels  
+- **`/docs/`** → Diagrams, guides, and roadmap  
+- **`/.github/`** → CI/CD configuration  
+- **`LICENSE`** → MIT open-source license  
+- **`README.md`** → Root documentation summary  
+
+---
+
 ## 📚 References
 
-TensorFlow Lite Models – TensorFlow Hub
+- 🧠 [**TensorFlow Lite Models** – TensorFlow Hub](https://tfhub.dev)  
+- 🌿 [**Cassava Dataset** – Kaggle: Cassava Leaf Disease Classification](https://www.kaggle.com/c/cassava-leaf-disease-classification)  
+- 💾 [**Flutter Hive DB** – Hive Documentation](https://docs.hivedb.dev)  
+- ⚙️ [**FastAPI** – Official Documentation](https://fastapi.tiangolo.com)  
 
-Cassava Dataset – Kaggle Cassava Leaf Disease
-
-Flutter Hive DB – Hive Docs
-
-FastAPI – Official Docs
+---
 
 ## 🌍 Summary
 
-AgriScan merges AI + offline-first mobile tech to create an intelligent, accessible solution for smallholder farmers.
-This modular setup ensures it can scale — from a single cassava model today, to a multi-crop ecosystem tomorrow.
+**AgriScan** merges **AI + offline-first mobile tech** to empower farmers with real-time crop health insights —  
+no internet dependency, no complex setup, just a smartphone and smart code.
 
-⚡ Fast. Lightweight. Built for the field.
+This modular setup ensures scalability — from a single cassava model today, to a **multi-crop ecosystem** tomorrow.  
+It’s designed for African contexts: **lightweight, fast, and field-ready.**
+
+> ⚡ **Fast. Lightweight. Built for the field.**
